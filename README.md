@@ -81,3 +81,13 @@ In this section, we create a workflow to compare MAG04 with publicly available g
 #### No 7. KEGG/KOFam Analysis
 
 The objective of this section is to visualize all of the genes that have KEGG-KOfam annotations and assess their distribution across metagenomes. Workflows can be found on this [webpage](https://hypocolypse.github.io/mg-function.html) or you can download the raw [Rmd file](https://github.com/hypocolypse/web/blob/master/mg-function.Rmd).
+
+## License
+
+This repository uses a dual-licensing model to cover both software/code and instructional/visual materials:
+
+* **Code and Pipelines:** All R scripts, R Markdown source code, and executable bioinformatics pipelines are licensed under the [MIT License](LICENSE). You are free to use, modify, and distribute the code, provided you include the original copyright notice.
+* **Text, Visuals, and Presentations:** All written instructional content, diagrams, visuals, slide decks, and rendered HTML web pages are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You are free to share and adapt this material for any purpose, provided you give appropriate credit.
+
+### How to Cite
+If you use these workflows, code, or visuals in your research or teaching, please cite the associated publication and/or this repository.
